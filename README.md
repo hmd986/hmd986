@@ -48,19 +48,20 @@ I specialize in **Enterprise Mainframe Modernization** and **AI-Driven Infrastru
 
 ---
 
-<!-- Uncomment once showcase repositories are published:
 ## 🌟 Featured Showcase Repositories
 
 | Repository | Focus Area | Technology Stack |
 | :--- | :--- | :--- |
+| 🤖 [**`agentic-mainframe-bridge`**](https://github.com/hmd986/agentic-mainframe-bridge) | Closed-loop AI assistant that translates natural language intent into verified Ansible plays on z/OS with log-parsing feedback. | `Gemini API` • `Docker` • `Ansible` • `ibm_zos_core` |
+
+<!-- Uncomment as remaining showcase repositories are published:
 | 🐍 [**`zos-zoau-python-toolkit`**](https://github.com/hmd986/zos-zoau-python-toolkit) | Production-grade Python scripts for z/OS dataset operations, `zoautil_py`, GDG roll-ins, and spool parsing without ISPF. | `Python 3.14` • `ZOAU 1.4` • `EBCDIC` • `z/OS USS` |
 | ⚙️ [**`dbb-z-pipeline-templates`**](https://github.com/hmd986/dbb-z-pipeline-templates) | Enterprise CI/CD pipeline blueprints using IBM DBB and Groovy for impact-only COBOL/PL/I compilation and link-editing. | `IBM DBB` • `Groovy` • `Git` • `Jenkins` • `COBOL` |
-| 🤖 [**`agentic-mainframe-bridge`**](https://github.com/hmd986/agentic-mainframe-bridge) | Closed-loop AI assistant that translates natural language intent into verified Ansible plays on z/OS with log-parsing feedback. | `Gemini API` • `Docker` • `Ansible` • `ibm_zos_core` |
 | 🎓 [**`zxplore-student-lab-accelerator`**](https://github.com/hmd986/zxplore-student-lab-accelerator) | University onboarding lab guiding CS students from Bash and Linux skills into z/OS USS, VS Code Zowe, and Python. | `IBM Z Xplore` • `USS` • `JCL` • `Education` |
 | 🧩 [**`mainframe-modernization-patterns`**](https://github.com/hmd986/mainframe-modernization-patterns) | Architectural reference patterns converting brittle Rexx scripts and manual operational runbooks into resilient code. | `Architecture` • `Python` • `Ansible` • `DevOps` |
+-->
 
 ---
--->
 
 ## ✍️ Published Technical Articles & Series
 
